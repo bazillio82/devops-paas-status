@@ -1,34 +1,31 @@
 # DevOps PaaS Status
 
-Simple Flask application created as part of the DevOps PaaS assignment.
+A simple Flask application deployed to Microsoft Azure App Service as part of the DevOps PaaS assignment.
 
-## Stack
+## Project
 
-- Python
+The application provides a simple status page and health-check endpoint.
+
+### Stack
+
+- Python 3.14
 - Flask
 - Gunicorn
 - HTML / CSS
-- Azure App Service
+- Git / GitHub
+- GitHub Actions
+- Microsoft Azure App Service
+- OIDC authentication for CI/CD
 
 ## Endpoints
 
 - `/` - application status page
 - `/health` - health check endpoint
 
-## Local run
+Example health response:
 
-Install dependencies:
-
-pip install -r requirements.txt
-
-Run with Gunicorn:
-
-gunicorn --bind 0.0.0.0:8000 app:app
-
-Health check:
-
-curl http://127.0.0.1:8000/health
-
-## Deployment
-
-Target platform: Azure App Service
+```json
+{
+  "service": "devops-paas-status",
+  "status": "healthy"
+}
