@@ -1,0 +1,57 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: #e2e8f0;
+}
+
+.container {
+    width: 90%;
+    max-width: 650px;
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 30px;
+    color: #f8fafc;
+}
+
+.status-card {
+    padding: 35px;
+    background: #1e293b;
+    border-radius: 14px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.status-indicator {
+    width: 18px;
+    height: 18px;
+    margin: 0 auto 15px;
+    border-radius: 50%;
+    background: #22c55e;
+    box-shadow: 0 0 14px #22c55e;
+}
+
+.status-card h2 {
+    color: #22c55e;
+    margin-top: 0;
+}
+
+.status-card p {
+    margin: 12px 0;
+    color: #cbd5e1;
+}
+
+.info {
+    margin-top: 25px;
+    color: #94a3b8;
+    font-size: 14px;
+}
