@@ -14,7 +14,7 @@ def index():
         "index.html",
         status="ONLINE",
         server=server_name,
-        environment=os.getenv("ENVIRONMENT", "Development"),
+        environment=os.getenv("ENVIRONMENT", "Production"),
         current_time=datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
     )
 
